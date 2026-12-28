@@ -1,0 +1,26 @@
+\usepackage[a4paper,
+    left=30mm,
+    right=15mm,
+    top=20mm,
+    bottom=15mm]{geometry}
+
+\usepackage[utf8]{inputenc}
+\usepackage[english,russian]{babel}
+\usepackage[small]{titlesec}
+\usepackage{amsmath}
+\usepackage{fontspec}
+\usepackage{indentfirst}
+\usepackage{fontsetup}
+\usepackage{float}
+
+\setlength{\parindent}{1.25cm}
+\linespread{1}
+
+% page numbering
+\usepackage{fancyhdr}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[R]{\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\addtocontents{toc}{\protect\thispagestyle{fancy}}
